@@ -1,0 +1,13 @@
+.usd-rub-card {
+    background-color: rgba(28, 28, 30, 0.92);
+    border-radius: 20px;
+    padding: 24px 26px 22px 26px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    min-width: 408px;
+    color: #ffffff;
+}
+.usd-rub-pair { font-size: 19px; font-weight: 700; color: #ffffff; }
+.usd-rub-name { font-size: 14px; color: rgba(235, 235, 245, 0.5); margin-top: 2px; }
+.usd-rub-value { font-size: 36px; font-weight: 700; color: #ffffff; margin-top: 10px; font-feature-settings: "tnum"; }
+.usd-rub-pill { color: #ffffff; font-size: 13px; font-weight: 700; border-radius: 8px; padding: 3px 9px; }
+.usd-rub-foot { font-size: 12px; color: rgba(235, 235, 245, 0.45); margin-top: 10px; }

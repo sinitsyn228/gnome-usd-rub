@@ -1,0 +1,9 @@
+{
+  "uuid": "usd-rub@local",
+  "name": "USD/RUB Widget",
+  "description": "Desktop widget with USD/RUB rate (CBR) and 30-day chart, placed under USA Clock.",
+  "shell-version": [
+    "51"
+  ],
+  "url": "https://github.com/sinitsyn228/gnome-usd-rub"
+}
